@@ -1,0 +1,13 @@
+{
+  "id": "400-dark-blue",
+  "title": "400x240 dark blue",
+  "size": "400x240",
+  "logoArea": "370x210",
+  "type": "dark",
+  "background": "blue",
+  "sample": "prosieben.png",
+  "files": 11720,
+  "updated": "2027-01-02T11:57:52Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
